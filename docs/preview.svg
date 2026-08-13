@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Media Contact Sheet">
+  <rect width="1280" height="720" fill="#101826"/>
+  <rect x="76" y="76" width="1128" height="568" rx="32" fill="#18253a" stroke="#51d19a" stroke-width="3"/>
+  <circle cx="184" cy="180" r="54" fill="#51d19a" opacity=".9"/>
+  <path d="M160 180h48M184 156v48" stroke="#101826" stroke-width="9" stroke-linecap="round"/>
+  <text x="260" y="174" fill="#f7fafc" font-size="56" font-family="Arial, sans-serif" font-weight="700">Media Contact Sheet</text>
+  <text x="260" y="230" fill="#b7c7dc" font-size="26" font-family="Arial, sans-serif">Локальный генератор контактных листов для папки с изображениями: миниатюры, имена файлов и сводная картинка для быстрого просмотра.</text>
+  <rect x="128" y="330" width="1024" height="200" rx="18" fill="#0f1724"/>
+  <text x="176" y="408" fill="#51d19a" font-size="28" font-family="monospace">локальная обработка · безопасный вывод · тесты</text>
+  <text x="176" y="465" fill="#d8e4f2" font-size="22" font-family="monospace">python src/cli.py --help</text>
+</svg>
